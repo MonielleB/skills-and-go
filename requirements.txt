@@ -3,3 +3,7 @@ numpy
 plotly
 gspread
 google-auth
+nbformat>=4.2.0
+ipython
+ipykernel
+fastmcp
