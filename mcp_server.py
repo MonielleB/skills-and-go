@@ -1,6 +1,3 @@
-from typing import Any
-
-
 import sys
 from pathlib import Path
 
@@ -14,7 +11,7 @@ from kpis import (
     get_taxa_comparecimento,
 )
 
-mcp = FastMCP["AestheticsClinique"]
+mcp = FastMCP("aesthetics-cliniquec")
 
 
 @mcp.tool()
